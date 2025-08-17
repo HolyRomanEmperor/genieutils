@@ -96,7 +96,7 @@ Length | MinVer | Description
 ---------------------------------------------------------------------
 c4     |        | Version (ASCII): 1.10, 1.18, 1.21
 u32    |        | Length of header (excluding version and self)
-s32    |        | Unknown cosntant = 2
+s32    |        | Unknown constant = 2
 u32    |        | Timestamp of last save
 str32  |        | Scenario Instructions
 u32    |        | Unknown constant = 0
@@ -243,7 +243,7 @@ u32    |        | Boolean: all techs?
 Starting age values:
 -1   None selected
 0    Dark Age
-1    Fuedal Age
+1    Feudal Age
 2    Castle Age
 3    Imperial Age
 4    Post-imperial Age
@@ -317,7 +317,7 @@ u16    |        | Unit "constant", e.g. Archer, Man-at-arms
 u8     |        | Unknown = 2
 f32    |        | Rotation, in radians
 u16    |        | Initial animation frame
-u32    |        | Garrisonned in ID
+u32    |        | Garrisoned in ID
 
 ==== Player Data 3 Section ====
 
@@ -495,12 +495,12 @@ AI Map Types:
 15	Migration
 16	Rivers
 17	Team islands
-18	
+18
 19	Scandinavia
-1A	
+1A
 1B	Yucatan
 1C	Salt marsh
-1D	
+1D
 1E	King of the hill
 1F	Oasis
 21	Nomad
@@ -576,23 +576,23 @@ F	Remove Object
 24  Flash Objects
 
 Conditions:
-1	Bring Object to Area 
-2	Bring Object to Object 
-3	Own Objects 
-4	Own Fewer Objects 
-5	Objects in Area 
-6	Destroy Object 
-7	Capture Object 
-8	Accumulate Attribute 
-9	Research Tehcnology 
-A	Timer 
-B	Object Selected 
-C	AI Signal 
-D	Player Defeated 
-E	Object Has Target 
-F	Object Visible 
-10	Object Not Visible 
-11	Researching Technology 
+1	Bring Object to Area
+2	Bring Object to Object
+3	Own Objects
+4	Own Fewer Objects
+5	Objects in Area
+6	Destroy Object
+7	Capture Object
+8	Accumulate Attribute
+9	Research Tehcnology
+A	Timer
+B	Object Selected
+C	AI Signal
+D	Player Defeated
+E	Object Has Target
+F	Object Visible
+10	Object Not Visible
+11	Researching Technology
 12	Units Garrisoned
 13	Difficulty Level
 14  Own Fewer Foundations

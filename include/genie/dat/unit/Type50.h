@@ -52,7 +52,7 @@ public:
   float ReloadTime = 0;
   int16_t ProjectileUnitID = -1;
 
-  /// Percentage value determining the probability of an attack hiting
+  /// Percentage value determining the probability of an attack hitting
   int16_t AccuracyPercent = 0;
 
   /// Used in AoE/RoR for towers.

@@ -85,7 +85,7 @@ public:
   void debug(const char *msg, ...);
 
   //----------------------------------------------------------------------------
-  /// Message that could interfere the programms behaviour should be printed
+  /// Message that could interfere the program's behaviour should be printed
   /// using this method.
   ///
   /// @param msg message to print
@@ -94,7 +94,7 @@ public:
 
   //----------------------------------------------------------------------------
   /// Method for printing information about a malfunction which are serious
-  /// but lets the programm continue.
+  /// but lets the program continue.
   ///
   /// @param msg message to print
   //

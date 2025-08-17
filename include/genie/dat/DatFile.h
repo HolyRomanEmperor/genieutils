@@ -66,7 +66,7 @@ public:
   virtual void setGameVersion(GameVersion gv);
 
   //----------------------------------------------------------------------------
-  /// Uncompress dat file.
+  /// Decompress dat file.
   //
   void extractRaw(const char *inFile, const char *outFile);
 

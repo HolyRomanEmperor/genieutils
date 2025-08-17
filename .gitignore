@@ -6,6 +6,7 @@
 
 # IDE Files
 *.kdev4
+/.idea
 
 # build subdirectory
 build/

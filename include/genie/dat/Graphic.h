@@ -40,7 +40,7 @@ public:
   /// These two name strings appear to be equal in all graphics, so the
   /// second one's use is unknown. Like the genie unit's internal name value,
   /// they are heavily abbreviated, such as "ARRG2NNE" meaning "Archery
-  /// Range Fuedal Age (orth) European"
+  /// Range Feudal Age (orth) European"
   std::string Name = "";
 
   /// Returns the size of FileName
@@ -68,7 +68,7 @@ public:
   /// Possible values: 0 (lowest layer) to 40 (highest layer)
   /// Graphics on a higher layer will be rendered above graphics of a lower
   /// layer. If graphics share the same layer, graphics will be displayed
-  /// dependend on their map positions.
+  /// depending on their map positions.
   ///
   uint8_t Layer = 0;
 
@@ -88,7 +88,7 @@ public:
   /// Number of frames per angle animation
   int16_t FrameCount = 0;
 
-  /// Number of angles tored in slp and also the number of extra structures.
+  /// Number of angles stored in slp and also the number of extra structures.
   /// If there are more than 1 angle, AngleCount/2 - 1 frames will be
   /// mirrored. That means angles starting from south going clockwise to
   /// north are stored and the others will be mirrored.

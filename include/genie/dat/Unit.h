@@ -160,7 +160,7 @@ public:
   /// ID of terrain restrictions that are imposed on the unit.
   int16_t TerrainRestriction = 0;
 
-  /// Bool which determines wheter the unit can fly.
+  /// Bool which determines whether the unit can fly.
   uint8_t FlyMode = 0;
 
   /// How much resources this unit is able to carry
@@ -178,7 +178,7 @@ public:
    *
    * - 0 does not place a dot on the mini-map. Eye candy, resources,
    *     fish traps, OUTLWs, and farms have this value
-   * - 1 places a square dot on the min-map for the unit. When the unit is
+   * - 1 places a square dot on the mini-map for the unit. When the unit is
    *     selected, the dot will turn white
    * - 2 places a diamond-shaped dot on the mini-map for the unit. When the unit
    *     is selected, the dot will turn white
@@ -215,7 +215,7 @@ public:
   /// 2 buildings, gold mine
   /// 3 berserk, flag x
   /// 5 units
-  /// 10 mountain(matches selction mask)
+  /// 10 mountain(matches selection mask)
   uint8_t ObstructionType = 0;
 
   /// 0 default, 1+ above

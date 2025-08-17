@@ -49,7 +49,7 @@ public:
   /// Holds the number of how much of the required technologies you need.
   int16_t RequiredTechCount = 0;
 
-  /// ID of the civilization that gets this technologie. -1 if unused
+  /// ID of the civilization that gets this technology. -1 if unused
   /// MinGameVersion: aok
   int16_t Civ = -1;
 
